@@ -8,3 +8,7 @@ __pycache__/
 *.mcpb
 server.json
 pyproject.toml
+docs/
+scripts/
+CLAUDE.md
+HANDOFF.md

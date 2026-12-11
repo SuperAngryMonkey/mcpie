@@ -30,3 +30,6 @@ Format loosely follows Keep a Changelog 1.1. Reconstructed on 2026-12-09 from gi
 ## [0.1.0] — 2026-08-15 — "the pizza button goes public"
 - **Added:** initial release: `pizza_status`, `pizza_find_store`, `pizza_menu`, `pizza_specials`, `pizza_dryrun`, `pizza_order` (gated on `confirm=True`); cash carryout; local TOML config.
 - **Changed:** PyPI distribution named `mcpie-pizza` (briefly `pizza-button`); trusted-publishing workflow added.
+
+## 2026-12-11
+- Added `scripts/build-mcpb.sh` (validate, pack, optional `--upload` to the release). `.mcpbignore` now excludes docs/, scripts/, CLAUDE.md, HANDOFF.md so the bundle matches the published 0.2.0 asset exactly.

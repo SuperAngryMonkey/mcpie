@@ -43,3 +43,7 @@ There is no test suite. Safe checks: `pizza_status`, `pizza_find_store`, `pizza_
 ## Backup
 
 Nothing server-side. The user's config and payment files are theirs; deleting them removes all state.
+
+## Claude Desktop bundle (.mcpb)
+
+`scripts/build-mcpb.sh` validates `manifest.json`, checks its version matches `pyproject.toml`, and packs `mcpie.mcpb` (contents controlled by `.mcpbignore`: LICENSE, PRIVACY.md, README.md, config.example.toml, icon.png, manifest.json). `scripts/build-mcpb.sh --upload` also attaches it to GitHub release `v<version>`, replacing any existing asset.
