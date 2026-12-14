@@ -24,7 +24,7 @@ A local **stdio** MCP server that places your pre-configured "usual" Domino's or
 
 - **No tests** in the repo; changes to `dominos.py` / `payment.py` are verified only by live use.
 - **No changelog existed** before 2026-12-09; `docs/CHANGELOG.md` is reconstructed from git and release titles. Update it with each release from now on.
-- Building the `.mcpb` bundle is not scripted in the repo (`.mcpbignore` + `manifest.json` only). Uploading it as a release asset is likewise manual — whether 0.2.0's bundle was attached is unknown.
+- Bundle build is scripted: `scripts/build-mcpb.sh` (validate + pack; `--upload` attaches it to release v<version>). 0.2.0's `mcpie.mcpb` is attached to the GitHub release (checked 2026-12-11).
 - A release needs `pyproject.toml`, `manifest.json` and both `version` fields in `server.json` bumped together.
 - Depends on an undocumented Domino's API and on monkey-patching `pizzapi`; expect breakage when Domino's changes its site.
 
